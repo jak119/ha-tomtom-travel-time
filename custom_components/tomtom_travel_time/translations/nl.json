@@ -3,11 +3,15 @@
   "config": {
     "step": {
       "user": {
-        "description": "Voer voor locaties het adres of de GPS-coördinaten van de locatie in (GPS-coördinaten moeten gescheiden worden door een komma). Je kunt ook een entity-ID invoeren die deze informatie in zijn status heeft, een entity-ID met latitude- en longitude-attributen, of de vriendelijke naam van een zone.",
+        "description": "Voeg de locaties van je route toe in reisvolgorde: de eerste locatie is het vertrekpunt, de laatste de bestemming en locaties daartussen zijn tussenstops, in de opgegeven volgorde. Minimaal twee zijn vereist.\n\nElke locatie kan een adres zijn, GPS-coördinaten gescheiden door een komma, een entity-ID die deze informatie in zijn status heeft, een entity-ID met latitude- en longitude-attributen, of de vriendelijke naam van een zone.",
         "data": {
           "name": "Naam",
           "api_key": "API-sleutel",
-          "locations": "Locaties"
+          "locations": "Locaties (in routevolgorde)"
+        },
+        "data_description": {
+          "api_key": "Je TomTom API-sleutel. Deze wordt verborgen tijdens het typen.",
+          "locations": "Vertrekpunt eerst, bestemming laatst, tussenstops daartussen in volgorde. Gebruik \"Locatie toevoegen\" voor elke extra stop."
         }
       }
     },
