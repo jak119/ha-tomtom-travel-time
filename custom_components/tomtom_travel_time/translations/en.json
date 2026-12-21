@@ -3,11 +3,15 @@
   "config": {
     "step": {
       "user": {
-        "description": "For locations, enter the address or the GPS coordinates of the location (GPS coordinates has to be separated by a comma). You can also enter an entity ID which provides this information in its state, an entity ID with latitude and longitude attributes, or zone friendly name.",
+        "description": "Add the locations of your route in travel order: the first location is the start, the last is the destination, and any locations in between are stops, visited in the order listed. At least two are required.\n\nEach location can be an address, GPS coordinates separated by a comma, an entity ID which provides this information in its state, an entity ID with latitude and longitude attributes, or a zone friendly name.",
         "data": {
           "name": "Name",
           "api_key": "API Key",
-          "locations": "Location"
+          "locations": "Locations (in route order)"
+        },
+        "data_description": {
+          "api_key": "Your TomTom API key. It is hidden while typing.",
+          "locations": "Start first, destination last, stops in between in order. Use \"Add Location\" for each additional stop."
         }
       }
     },

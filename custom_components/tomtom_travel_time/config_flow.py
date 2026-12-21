@@ -80,7 +80,7 @@ OPTIONS_SCHEMA = probatio.Schema(
 CONFIG_SCHEMA = probatio.Schema(
     {
         probatio.Required(CONF_NAME, default=DEFAULT_NAME): TextSelector(),
-        probatio.Required(CONF_API_KEY): TextSelector(),
+        probatio.Required(CONF_API_KEY): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD)),
         probatio.Required(CONF_LOCATIONS): TextSelector(
             TextSelectorConfig(
                 type=TextSelectorType.TEXT,
